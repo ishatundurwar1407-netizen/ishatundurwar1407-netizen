@@ -6,3 +6,11 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,python,fastapi,mongodb&perline=5&theme=light" />
 </p>
+<h2 align="center">✨ About Me</h2>
+
+<p align="center">
+  🎓 Second-Year B.Tech Computer Engineering Student<br/>
+  💻 Interested in Full-Stack Web Development<br/>
+  🚀 Building projects that solve real-world problems<br/>
+  🌱 Always learning and exploring new technologies
+</p>

@@ -14,3 +14,12 @@
   🚀 Building projects that solve real-world problems<br/>
   🌱 Always learning and exploring new technologies
 </p>
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ishatundurwar1407-netizen&show_icons=true&theme=default&title_color=A78BFA&icon_color=F9A8D4&text_color=6B7280&bg_color=FFFFFF&hide_border=true" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishatundurwar1407-netizen&layout=compact&theme=default&title_color=A78BFA&text_color=6B7280&bg_color=FFFFFF&hide_border=true" height="170"/>
+
+</div>

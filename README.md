@@ -1,6 +1,22 @@
+
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=D8B4FE&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Isha;B.Tech+Computer+Engineering+Student;Aspiring+Full-Stack+Developer;Building+Projects+%26+Exploring+AI" />
+
+<h1>Hi, I'm Isha! 💜</h1>
+
+<h3>Aspiring Full-Stack Developer</h3>
+
+<p>
+  🎓 Second-Year B.Tech Computer Engineering Student
+  <br/>
+  💻 Passionate about Web Development
+  <br/>
+  🚀 Building Projects & Exploring AI
+  <br/>
+  🌱 Always Learning, Always Growing
+</p>
+
 </div>
+
 <h2 align="center">🛠️ Tech Stack & Tools</h2>
 
 <p align="center">
@@ -14,9 +30,6 @@
   🚀 Building projects that solve real-world problems<br/>
   🌱 Always learning and exploring new technologies
 </p>
-<h2 align="center">📊 GitHub Statistics</h2>
-
-
 
 <h2 align="center">💜 Featured Projects</h2>
 
@@ -58,3 +71,30 @@
   </tr>
 </table>
 
+
+<h2 align="center">🌱 Currently Learning</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp&theme=light" />
+</p>
+
+<p align="center">
+  📚 Exploring Java Programming
+  <br/>
+  💻 Advancing my Data Structures & Algorithms skills in C++
+  <br/>
+  🚀 Strengthening Problem-Solving Skills
+</p>
+
+
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/isha-tundurwar-4aa918426" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ishatundurwar1407-netizen" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
+  </a>
+</p>
